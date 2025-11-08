@@ -1,6 +1,6 @@
 ﻿using System;
 
- 
+ // Test trigger commit
 
 namespace MyTeamCityProject
 
