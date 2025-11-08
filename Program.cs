@@ -1,6 +1,7 @@
 ﻿using System;
 
  // Test trigger commit
+ // Test TeamCity VCS trigger
 
 namespace MyTeamCityProject
 
