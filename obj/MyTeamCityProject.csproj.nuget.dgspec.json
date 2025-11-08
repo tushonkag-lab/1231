@@ -1,17 +1,17 @@
 {
   "format": 1,
   "restore": {
-    "C:\\Users\\Швед\\Desktop\\dist\\MyTeamCityProject\\MyTeamCityProject.csproj": {}
+    "E:\\1\\TeamCity\\buildAgent\\work\\2b35ac7e0452d98f\\MyTeamCityProject\\MyTeamCityProject.csproj": {}
   },
   "projects": {
-    "C:\\Users\\Швед\\Desktop\\dist\\MyTeamCityProject\\MyTeamCityProject.csproj": {
+    "E:\\1\\TeamCity\\buildAgent\\work\\2b35ac7e0452d98f\\MyTeamCityProject\\MyTeamCityProject.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Users\\Швед\\Desktop\\dist\\MyTeamCityProject\\MyTeamCityProject.csproj",
+        "projectUniqueName": "E:\\1\\TeamCity\\buildAgent\\work\\2b35ac7e0452d98f\\MyTeamCityProject\\MyTeamCityProject.csproj",
         "projectName": "MyTeamCityProject",
-        "projectPath": "C:\\Users\\Швед\\Desktop\\dist\\MyTeamCityProject\\MyTeamCityProject.csproj",
+        "projectPath": "E:\\1\\TeamCity\\buildAgent\\work\\2b35ac7e0452d98f\\MyTeamCityProject\\MyTeamCityProject.csproj",
         "packagesPath": "C:\\Users\\Швед\\.nuget\\packages\\",
-        "outputPath": "C:\\Users\\Швед\\Desktop\\dist\\MyTeamCityProject\\obj\\",
+        "outputPath": "E:\\1\\TeamCity\\buildAgent\\work\\2b35ac7e0452d98f\\MyTeamCityProject\\obj\\",
         "projectStyle": "PackageReference",
         "fallbackFolders": [
           "D:\\Vishyal\\3\\NuGetPackages"
